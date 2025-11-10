@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">BloodBank</string>
+    <string name="title_activity_request">RequestActivity</string>
+
+    <string-array name="city_arrays">
+        <item>Nashik</item>
+        <item>Tuljapur</item>
+        <item>Latur</item>
+        <item>Pune</item>
+        <item>Mumbai</item>
+        <item>Nagpur</item>
+        <item>Kolhapur</item>
+        <item>Aurangabad</item>
+        <item>Solapur</item>
+        <item>Ratnagiri</item>
+        <item>Ahmednagar</item>
+        <item>Mulshi</item>
+        <item>Lavasa</item>
+    </string-array>
+
+    <string-array name="bg_arrays">
+        <item>A+</item>
+        <item>B+</item>
+        <item>O+</item>
+        <item>AB+</item>
+        <item>A-</item>
+        <item>B-</item>
+        <item>O-</item>
+        <item>AB-</item>
+    </string-array>
+
+    <string-array name="nashik_arrays">
+        <item>Panchavati</item>
+        <item>Amrutdham</item>
+        <item>Dsouza Colony</item>
+        <item>Vindavan Nagar</item>
+    </string-array>
+
+    <string-array name="tuljapur_arrays">
+        <item>Tulja Bhavani Temple</item>
+        <item>Ghat Shila</item>
+        <item>Paapnashi Tirth</item>
+        <item>Naldurg Ford</item>
+
+    </string-array>
+    <string-array name="latur_arrays">
+        <item>Nana Nani Park</item>
+        <item>Balaji Mandir</item>
+        <item>Ganj Golai</item>
+        <item>Vrundavan Park Chakur</item>
+
+    </string-array>
+    <string-array name="pune_arrays">
+        <item>Katraj</item>
+        <item>Kothrud</item>
+        <item>Hadapsar</item>
+        <item>Chandni Chowk</item>
+        <item>Sinhagad Ford</item>
+        <item>Shanivar Wada</item>
+        <item>Lal Mahal</item>
+    </string-array>
+
+    <string-array name="mumbai_arrays">
+        <item>Thane</item>
+        <item>Marine drive</item>
+        <item>Gateway Of India</item>
+        <item>Juhu Beach</item>
+
+    </string-array>
+    <string-array name="nagpur_arrays">
+        <item>Ambazari Lake</item>
+        <item>Dikshabhoomi</item>
+        <item>Maharaj Bagh Zoo</item>
+        <item>Futala Lake</item>
+
+    </string-array>
+    <string-array name="kolhapur_arrays">
+        <item>Shree Mahalaxmi Temple</item>
+        <item>Rankala Lake</item>
+        <item>Jyotiba</item>
+        <item>New Palace</item>
+
+    </string-array>
+    <string-array name="aurangabad_arrays">
+        <item>Bibi Ka Maqbara</item>
+        <item>Aurangabad Caves</item>
+        <item>Panchakki</item>
+        <item>Soneri Mahal</item>
+        <item>Siddharth Garden And Zoo</item>
+        <item>Chand Minar</item>
+    </string-array>
+    <string-array name="solapur_arrays">
+        <item>Siddheshwar Temple</item>
+        <item>Bhuikot Killa</item>
+        <item>Rupa Bhvani Road</item>
+        <item>Khandoba Temple</item>
+
+    </string-array>
+    <string-array name="ratnagiri_arrays">
+        <item>Ratnagiri Ford</item>
+        <item>Thiba Palace</item>
+        <item>Mandavi Beach</item>
+        <item>Ratnadurg Ford</item>
+
+    </string-array>
+    <string-array name="ahmednagar_arrays">
+        <item>Ahmednagar Ford</item>
+        <item>Vishal Ganpati Temple</item>
+        <item>Farah Bagh</item>
+        <item>Hatti Barav</item>
+
+    </string-array>
+    <string-array name="mulshi_arrays">
+        <item>Lavale</item>
+        <item>Tamhini Ghat</item>
+        <item>Mulshi Lake</item>
+        <item>Pirangut Camp</item>
+    </string-array>
+
+    <string-array name="lavasa_arrays">
+        <item>Sightseeing</item>
+        <item>Lakeside Promenade</item>
+        <item>Bamboosa</item>
+        <item>Temghar Dam</item>
+    </string-array>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
